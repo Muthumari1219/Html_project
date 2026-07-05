@@ -1,0 +1,18 @@
+/* selector (or) .class selector(or) #id {declaration block
+Propertyname:value;
+Propertuname:value;
+}
+*/
+h1{
+    border:5px solid red;
+    background-color: aquamarine;
+    color:white;
+    height: 100px;
+    width: 300px;
+    padding:30px;
+    margin:10px;
+
+}
+.container{
+    border:5px solid black;
+}
